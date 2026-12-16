@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10264b">
+<title>NEW HORIZONS PUBLIC SCHOOLS | Sadiqabad</title>
+<style>
+:root{--navy:#10264b;--navy2:#193966;--red:#c92d3a;--gold:#f1bd55;--ink:#18243a;--muted:#64748b;--paper:#f5f7fb;--white:#fff;--line:#e5eaf2;--green:#18865b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+a{color:inherit;text-decoration:none}.topbar{background:var(--navy);color:#eaf0fb;font-size:13px;padding:8px 5%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 4px 18px #10264b12}.nav{max-width:1180px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}.brand img{width:66px;height:66px;object-fit:contain;border-radius:10px;background:white}.brand strong{display:block;color:var(--navy);font-size:17px;line-height:1.2}.brand small{color:var(--red);font-weight:700;letter-spacing:1.2px;font-size:10px}
+nav{display:flex;gap:20px;align-items:center;font-size:14px;font-weight:700;color:#34445d}nav a:hover{color:var(--red)}.btn{border:0;border-radius:9px;padding:12px 18px;background:var(--red);color:#fff;font-weight:700;cursor:pointer;display:inline-block}.btn:hover{filter:brightness(.94)}.btn.navy{background:var(--navy)}.btn.light{background:#fff;color:var(--navy);border:1px solid var(--line)}
+.hero{background:linear-gradient(115deg,#10264b 0%,#1a3c70 68%,#254b7c 100%);color:#fff;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff22;border-radius:50%;right:-100px;top:-150px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff06}
+.hero-inner{max-width:1180px;margin:auto;padding:78px 22px 84px;position:relative;z-index:1;display:grid;grid-template-columns:1.35fr .65fr;gap:38px;align-items:center}.eyebrow{color:#ffd27c;font-weight:800;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.08;margin:12px 0 18px;max-width:720px}.hero h1 span{color:#ffcf73}.hero p{max-width:620px;color:#e1e9f6;font-size:17px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.hero-card{background:#fff;color:var(--navy);border-radius:18px;padding:24px;box-shadow:0 20px 50px #07162d55;transform:rotate(1deg)}.hero-card img{width:100%;max-height:205px;object-fit:contain}.hero-card h3{margin:8px 0 2px;text-align:center}.hero-card p{text-align:center;color:var(--muted);font-size:13px;margin:0}
+.stats{max-width:1100px;margin:-28px auto 0;position:relative;z-index:2;padding:0 18px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stat{background:white;border-radius:13px;padding:18px;text-align:center;box-shadow:0 8px 26px #10264b12}.stat b{font-size:24px;color:var(--red);display:block}.stat span{font-size:13px;color:var(--muted);font-weight:700}
+section{padding:68px 20px}.wrap{max-width:1100px;margin:auto}.section-head{text-align:center;margin-bottom:32px}.section-head small{color:var(--red);font-weight:800;letter-spacing:1.8px}.section-head h2{color:var(--navy);font-size:32px;margin:7px 0}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:23px;box-shadow:0 7px 22px #10264b08}.card .icon{width:43px;height:43px;background:#fff0f1;color:var(--red);border-radius:12px;display:grid;place-items:center;font-size:22px}.card h3{color:var(--navy);margin:13px 0 5px}.card p{color:var(--muted);font-size:14px;margin:0}
+.classes{background:#fff}.class-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.class-pill{padding:17px 10px;background:#f5f7fb;border:1px solid var(--line);border-radius:12px;text-align:center;font-weight:800;color:var(--navy)}.class-pill span{display:block;color:var(--red);font-size:12px;font-weight:600}
+.admission{background:linear-gradient(135deg,#fff 0%,#f0f4fb 100%)}.form-card{max-width:850px;margin:auto;background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 12px 35px #10264b0c}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field label{display:block;font-size:13px;font-weight:700;color:#34445d;margin:0 0 6px}.field input,.field select,.field textarea{width:100%;padding:12px 13px;border:1px solid #dbe2ec;border-radius:9px;font:inherit;background:#fff;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:#5678aa;box-shadow:0 0 0 3px #19396612}.field.full{grid-column:1/-1}.hint{font-size:12px;color:var(--muted)}
+.contact{background:var(--navy);color:#fff}.contact .section-head h2{color:#fff}.contact .section-head p{color:#d5deed}.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.contact-item{background:#ffffff10;border:1px solid #ffffff20;padding:20px;border-radius:13px}.contact-item b{display:block;color:#ffd27c;margin-bottom:5px}.contact-item span{color:#e3eaf5}
+footer{background:#0b1a34;color:#b9c5d8;padding:22px;text-align:center;font-size:13px}
+.admin-fab{position:fixed;bottom:18px;right:18px;z-index:20;border-radius:30px;padding:11px 16px;background:var(--navy);color:#fff;border:1px solid #ffffff33;font-size:12px;font-weight:700;box-shadow:0 5px 20px #0003;cursor:pointer}
+.modal{display:none;position:fixed;inset:0;background:#07162dcc;z-index:30;padding:18px;overflow:auto}.modal.show{display:block}.modal-box{max-width:950px;margin:4vh auto;background:#fff;border-radius:17px;padding:24px;position:relative}.close{float:right;border:0;background:#edf1f7;border-radius:8px;padding:8px 12px;cursor:pointer}.admin-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.admin-tabs button{border:1px solid var(--line);background:#f5f7fb;border-radius:8px;padding:9px 13px;cursor:pointer;font-weight:700}.admin-tabs button.active{background:var(--navy);color:white}.admin-panel{display:none}.admin-panel.active{display:block}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}th{background:#f5f7fb;color:var(--navy)}.notice{padding:12px;border-radius:9px;background:#fff7e8;color:#7b5514;font-size:13px;margin:12px 0}.status{padding:8px 10px;border-radius:8px;background:#eff6ff;color:#1d4e89;font-size:13px}
+@media(max-width:800px){nav{display:none}.hero-inner{grid-template-columns:1fr;padding-top:55px}.hero-card{max-width:330px}.cards{grid-template-columns:1fr}.class-grid{grid-template-columns:repeat(2,1fr)}.contact-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.stat{padding:12px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.brand img{width:54px;height:54px}.brand strong{font-size:14px}}
+</style>
+</head>
+<body>
+<div class="topbar"><span>📍 Sadiqabad, District Rahim Yar Khan, Punjab</span><span>WhatsApp: 0305 8059363</span></div>
+<header><div class="nav">
+<a class="brand" href="#home"><img src="school-logo.jpg" alt="Horizon Public School logo"><span><strong>NEW HORIZONS<br>PUBLIC SCHOOLS</strong><small>LEARN • GROW • SUCCEED</small></span></a>
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#classes">Classes</a><a href="#admission">Admissions</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#admission">Apply for Admission</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+<div><div class="eyebrow">WELCOME TO A BRIGHTER FUTURE</div><h1>Discover. Learn.<br><span>Achieve More.</span></h1><p>Welcome to NEW HORIZONS PUBLIC SCHOOLS, Sadiqabad — a place where curiosity is encouraged, confidence is built, and every learner is supported to grow.</p><div class="hero-actions"><a class="btn" href="#admission">Start Admission</a><a class="btn light" href="#about">Explore Our School</a></div></div>
+<div class="hero-card"><img src="school-logo.jpg" alt="Horizon Public School emblem"><h3>HORIZON PUBLIC SCHOOL</h3><p>Our school identity • Sadiqabad</p></div>
+</div></section>
+<div class="stats"><div class="stat"><b>1–10</b><span>Classes</span></div><div class="stat"><b>Every Learner</b><span>Matters</span></div><div class="stat"><b>Future Ready</b><span>Learning Journey</span></div></div>
+<section id="about"><div class="wrap"><div class="section-head"><small>ABOUT OUR SCHOOL</small><h2>Learning with purpose</h2><p>A welcoming learning environment focused on knowledge, character and progress.</p></div><div class="cards">
+<div class="card"><div class="icon">📘</div><h3>Quality Learning</h3><p>Encouraging strong foundations, classroom participation and a love of learning.</p></div>
+<div class="card"><div class="icon">🌱</div><h3>Personal Growth</h3><p>Supporting students as they build confidence, responsibility and good habits.</p></div>
+<div class="card"><div class="icon">🎓</div><h3>Bright Futures</h3><p>Helping learners develop the skills and knowledge to take their next steps.</p></div>
+</div></div></section>
+<section class="classes" id="classes"><div class="wrap"><div class="section-head"><small>ACADEMIC PROGRAM</small><h2>Classes 1 to 10</h2><p>Choose the class for which you want to enquire about admission.</p></div><div class="class-grid">
+<div class="class-pill">Class 1<span>Primary</span></div><div class="class-pill">Class 2<span>Primary</span></div><div class="class-pill">Class 3<span>Primary</span></div><div class="class-pill">Class 4<span>Primary</span></div><div class="class-pill">Class 5<span>Primary</span></div><div class="class-pill">Class 6<span>Middle</span></div><div class="class-pill">Class 7<span>Middle</span></div><div class="class-pill">Class 8<span>Middle</span></div><div class="class-pill">Class 9<span>Secondary</span></div><div class="class-pill">Class 10<span>Secondary</span></div>
+</div></div></section>
+<section class="admission" id="admission"><div class="wrap"><div class="section-head"><small>JOIN OUR SCHOOL</small><h2>Admission Enquiry Form</h2><p>Submit your details and the school will contact you.</p></div>
+<div class="form-card"><form id="admissionForm"><div class="form-grid">
+<div class="field"><label>Student full name *</label><input name="studentName" required placeholder="Student name"></div>
+<div class="field"><label>Father / Guardian name *</label><input name="fatherName" required placeholder="Father or guardian name"></div>
+<div class="field"><label>Class applying for *</label><select name="className" required><option value="">Select class</option><option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option><option>Class 6</option><option>Class 7</option><option>Class 8</option><option>Class 9</option><option>Class 10</option></select></div>
+<div class="field"><label>WhatsApp / Phone *</label><input name="phone" required inputmode="tel" placeholder="03xx xxxxxxx"></div>
+<div class="field"><label>Previous school</label><input name="previousSchool" placeholder="Previous school (if any)"></div>
+<div class="field"><label>Address *</label><input name="address" required placeholder="Home address"></div>
+<div class="field full"><label>Message (optional)</label><textarea name="message" rows="3" placeholder="Any question for the school?"></textarea></div>
+<div class="field full"><button class="btn" type="submit">Send Admission Enquiry</button> <span class="hint" id="formStatus">This form needs Firebase configuration before it can save online.</span></div>
+</div></form></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="section-head"><small>GET IN TOUCH</small><h2>We would love to hear from you</h2><p>Contact the school for admission details and general enquiries.</p></div><div class="contact-grid">
+<div class="contact-item"><b>School Location</b><span>Sadiqabad, District Rahim Yar Khan, Punjab, Pakistan</span></div>
+<div class="contact-item"><b>WhatsApp / Phone</b><span>0305 8059363</span><p><a class="btn" style="margin-top:12px;background:#18865b" href="https://wa.me/923058059363" target="_blank" rel="noopener">Chat on WhatsApp</a></p></div>
+<div class="contact-item"><b>Email</b><span>mudassirsomroo531@gmail.com</span><p><a href="mailto:mudassirsomroo531@gmail.com">Send an email</a></p></div>
+</div></div></section>
+</main>
+<footer>© <span id="year"></span> NEW HORIZONS PUBLIC SCHOOLS · Sadiqabad, Pakistan</footer>
+<button class="admin-fab" id="adminOpen">Admin Login</button>
+<div class="modal" id="adminModal"><div class="modal-box"><button class="close" id="adminClose">Close ✕</button><h2 style="color:#10264b;margin:0">School Admin Panel</h2><p class="hint">Secure Firebase sign-in and database setup are required to activate administration.</p>
+<div class="notice">Setup required: add your Firebase project configuration in this website before using online admissions, staff/student records or fee management. Do not publish an admin password in the website code.</div>
+<div id="loginArea"><div class="form-grid"><div class="field"><label>Admin email</label><input id="adminEmail" type="email" value="mudassirsomroo531@gmail.com"></div><div class="field"><label>Password</label><input id="adminPassword" type="password" placeholder="Firebase admin password"></div></div><button class="btn navy" style="margin-top:14px" id="loginBtn">Sign in</button><p class="hint" id="loginStatus"></p></div>
+<div id="adminArea" style="display:none"><div class="admin-tabs"><button class="active" data-tab="fees">Fees Settings</button><button data-tab="admissions">Admissions</button><button data-tab="records">Student Records</button></div>
+<div class="admin-panel active" id="panel-fees"><h3>Set monthly fees by class</h3><p class="hint">Set or change fees whenever needed. Individual student fees can also be set separately.</p><div class="form-grid"><div class="field"><label>Class</label><select id="feeClass"><option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option><option>Class 6</option><option>Class 7</option><option>Class 8</option><option>Class 9</option><option>Class 10</option></select></div><div class="field"><label>Monthly fee (PKR)</label><input id="feeAmount" type="number" min="0" placeholder="Enter amount"></div></div><button class="btn navy" id="saveFee" style="margin-top:12px">Save fee setting</button><p class="hint" id="feeStatus"></p><div class="table-wrap"><table><thead><tr><th>Class</th><th>Monthly fee</th></tr></thead><tbody id="feeTable"><tr><td colspan="2">No fee settings saved yet.</td></tr></tbody></table></div></div>
+<div class="admin-panel" id="panel-admissions"><h3>Admission enquiries</h3><div id="admissionList" class="hint">No online records loaded.</div></div>
+<div class="admin-panel" id="panel-records"><h3>Student records</h3><p class="hint">Student records, fee payments and attendance can be enabled after Firebase database setup.</p></div>
+<button class="btn light" id="logoutBtn" style="margin-top:20px">Sign out</button></div>
+</div></div>
+<script type="module">
+/*
+ FIREBASE SETUP:
+ 1) Create a Firebase project at https://console.firebase.google.com/
+ 2) Add a Web App and copy its firebaseConfig below.
+ 3) Enable Authentication > Email/Password and create the admin user.
+ 4) Create Firestore Database.
+ 5) Apply secure Firestore rules before publishing.
+*/
+const firebaseConfig = {
+  apiKey: "PASTE_YOUR_FIREBASE_API_KEY",
+  authDomain: "PASTE_YOUR_PROJECT.firebaseapp.com",
+  projectId: "PASTE_YOUR_PROJECT_ID",
+  storageBucket: "PASTE_YOUR_PROJECT.appspot.com",
+  messagingSenderId: "PASTE_YOUR_SENDER_ID",
+  appId: "PASTE_YOUR_APP_ID"
+};
+let auth=null, db=null, firebaseReady=false;
+const $=id=>document.getElementById(id);
+$("year").textContent=new Date().getFullYear();
+$("adminOpen").onclick=()=>$("adminModal").classList.add("show");
+$("adminClose").onclick=()=>$("adminModal").classList.remove("show");
+$("adminModal").addEventListener("click",e=>{if(e.target===$("adminModal"))$("adminModal").classList.remove("show")});
+const classes=Array.from({length:10},(_,i)=>`Class ${i+1}`);
+let localFees={};
+function renderFees(){const entries=Object.entries(localFees);$("feeTable").innerHTML=entries.length?entries.map(([c,v])=>`<tr><td>${c}</td><td>Rs. ${Number(v).toLocaleString("en-PK")}</td></tr>`).join(""):'<tr><td colspan="2">No fee settings saved yet.</td></tr>'}
+$("saveFee").onclick=async()=>{const c=$("feeClass").value,v=$("feeAmount").value;if(v===""||Number(v)<0){$("feeStatus").textContent="Enter a valid fee amount.";return}
+ if(!firebaseReady){localFees[c]=Number(v);renderFees();$("feeStatus").textContent="Preview saved on this device only. Configure Firebase to save online.";return}
+ try{const {doc,setDoc}=await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js");await setDoc(doc(db,"settings","fees"),{...localFees,[c]:Number(v)},{merge:true});localFees[c]=Number(v);renderFees();$("feeStatus").textContent="Fee setting saved online."}catch(e){$("feeStatus").textContent="Could not save: "+e.message}
+};
+document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-tab]").forEach(x=>x.classList.remove("active"));document.querySelectorAll(".admin-panel").forEach(x=>x.classList.remove("active"));b.classList.add("active");$("panel-"+b.dataset.tab).classList.add("active")});
+$("loginBtn").onclick=async()=>{if(!firebaseReady){$("loginStatus").textContent="Firebase is not connected yet. Complete the setup steps first.";return}
+ try{const {signInWithEmailAndPassword}=await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js");await signInWithEmailAndPassword(auth,$("adminEmail").value,$("adminPassword").value);$("loginArea").style.display="none";$("adminArea").style.display="block";$("loginStatus").textContent=""}catch(e){$("loginStatus").textContent="Sign-in failed: "+e.message}
+};
+$("logoutBtn").onclick=async()=>{if(auth){const {signOut}=await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js");await signOut(auth)}$("adminArea").style.display="none";$("loginArea").style.display="block";$("adminPassword").value=""};
+$("admissionForm").addEventListener("submit",async e=>{e.preventDefault();const data=Object.fromEntries(new FormData(e.target).entries());if(!firebaseReady){$("formStatus").textContent="Website preview only: Firebase must be connected before enquiries can be submitted online.";return}
+ try{const {collection,addDoc,serverTimestamp}=await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js");await addDoc(collection(db,"admissionEnquiries"),{...data,createdAt:serverTimestamp(),status:"new"});$("formStatus").textContent="Thank you! Your admission enquiry has been submitted.";e.target.reset()}catch(err){$("formStatus").textContent="Submission failed. Please contact the school on WhatsApp."}
+});
+(async()=>{if(firebaseConfig.apiKey.startsWith("PASTE_"))return;try{const {initializeApp}=await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js");const {getAuth}=await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js");const {getFirestore}=await import("https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js");const app=initializeApp(firebaseConfig);auth=getAuth(app);db=getFirestore(app);firebaseReady=true;$("formStatus").textContent="Online admission enquiry is ready."; }catch(e){console.error(e);$("formStatus").textContent="Firebase connection error. Check configuration."}})();
+</script>
+</body></html>
